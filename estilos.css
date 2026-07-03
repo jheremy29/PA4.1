@@ -1,0 +1,1213 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    #princi {
+    
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* CAMBIO CLAVE: Fondo completamente negro y sin imágenes de fondo */
+    background-color: #000000 !important; 
+    background-image: none !important; 
+    background-position: center 20%; /* Centrado horizontalmente, pero subido al 20% del techo */
+}
+.logo-container {
+    margin: 10px auto px auto; /* Controla el espacio entre el eslogan y el menú */
+    width: 230px; /* Reducimos un poco el tamaño del logo para que el eslogan tenga más aire arriba */
+}
+.main-logo {
+    width: 80%;       /* Hace que la imagen ocupe el tamaño de su contenedor */
+    height: auto;      /* Mantiene la proporción perfecta sin deformar el círculo */
+    display: block;
+}
+
+/* Contenedor Hero (Fondo completo) */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+/* Capa oscura translúcida */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    z-index: 1;
+}
+
+/* Contenido principal centrado */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 800px;
+    padding: 20px;
+}
+
+/* Título principal */
+.brand-title {
+    font-size: 4rem;
+    font-weight: 700;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: orange;
+}
+
+/* Slogan */
+.slogan {
+    font-family: 'Arial', sans-serif;
+    font-size: 2.2rem; /* Si se sigue saliendo en pantallas chicas, puedes bajarlo a 1.8rem */
+    font-weight: bold;
+    font-style: italic;
+    color: #ff9800; /* Color naranja/amarillo de tu marca */
+    margin: 0 0 20px 0; /* Eliminamos márgenes raros, solo 20px hacia abajo */
+    text-align: center;
+    width: 90%;
+}
+/* Estilo dinámico para las palabras clave */
+.slogan .highlight {
+    color: #ffc107; /* El amarillo de tus hamburguesas */
+    font-weight: bold;
+    font-style: italic;
+    text-transform: uppercase; /* Opcional: para darle más fuerza */
+}
+
+
+/* Menú de Navegación */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.main-nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover, 
+.main-nav a.active {
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 5px;
+}
+
+/* Iconos de Redes Sociales */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.social-icons a {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+/* ==========================================
+   ESTILOS ADICIONALES PARA BLOG.HTML
+   ========================================== */
+
+/* Cabecera fija en la parte superior */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    box-shadow: 0 2px 10px black;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+body{
+    background-color: #000;
+}
+
+.header-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    ;
+}
+
+.blog-logo {
+    font-family: 'Georgia', serif;
+    font-size: 3rem;
+    font-style: italic;
+    color: orange;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+/* Menú con Iconos */
+.blog-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.blog-nav a {
+    color: #ffffff ;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 6px; /* Espacio entre el icono y el texto */
+    transition: color 0.3s;
+    margin-bottom: 40px; /* Esto reemplaza limpiamente los <br> anteriores */
+}
+
+.blog-nav a:hover,
+.blog-nav a.active {
+    color:#ffc107  ; /* Color azul/morado activo que se ve en la imagen */
+}
+
+.blog-nav a.active {
+    border-bottom: 2px solid orange; /* Línea naranja/roja debajo del menú activo */
+    padding-bottom: 4px;
+    color: rgb(82, 82, 252);
+}
+
+/* Contenedor del contenido con margen superior debido a la cabecera fija */
+.blog-container {
+    max-width: 800px;
+    margin: 160px auto 40px auto; /* 160px previene que el menú tape el contenido */
+    padding: 0 20px;
+    background-color: #000;
+    color: #fff;
+}
+
+/* Imagen principal del post */
+.post-featured-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Encabezado del post (Título y Autor alineados) */
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.post-title {
+    font-family: 'Georgia', serif;
+    font-size: 1.6rem;
+    color: #ffffff;
+}
+
+/* Caja de autor e imagen redondeada */
+.author-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.author-name {
+    font-size: 0.8rem;
+    color: #bbb;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.author-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%; /* Esto hace la imagen completamente redondeada */
+    object-fit: cover;
+}
+
+/* Estilos de los textos del post */
+.post-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #eeeeee;
+    text-align: justify; /* Alineación justificada como en tu diseño */
+    margin-bottom: 20px;
+}
+
+.post-date {
+    font-weight: normal;
+}
+
+/* Bloque de texto con la imagen flotante (Ilustración de la taza) */
+.text-with-image {
+    overflow: hidden; /* Limpia el float */
+    margin-bottom: 20px;
+}
+
+.inline-illustration {
+    float: left; /* Alínea la imagen a la izquierda permitiendo que el texto la rodee */
+    width: 130px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+/* Footer y Redes Sociales del Blog */
+.blog-footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.social-text {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+    text-align: center !important;
+}
+
+.blog-social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: #000; /* Barra negra del fondo para las redes */
+    padding: 15px 0;
+    margin-left: -20px; /* Expande la barra horizontalmente si deseas simular la imagen */
+    margin-right: -20px;
+}
+
+.blog-social-icons a {
+    color: #fff;
+    font-size: 1.2rem;
+    transition: opacity 0.2s;
+}
+
+.blog-social-icons a:hover {
+    opacity: 0.7;
+}
+
+/* ==========================================
+   ESTILOS ADICIONALES PARA CARTA.HTML
+   ========================================== */
+
+/* Contenedor principal de la galería */
+.gallery-container {
+    max-width: 1000px;
+    margin: 160px auto 40px auto; /* Mismo margen para respetar la cabecera fija */
+    padding: 0 20px;
+    background-color: black;
+}
+
+/* Alineación de imágenes con Flexbox */
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap; /* Permite que las imágenes bajen a la siguiente fila */
+    justify-content: center; /* Centra los elementos */
+    gap: 30px; /* Espacio uniforme entre las tarjetas de imagen */
+    margin-bottom: 50px;
+}
+
+/* Tarjeta individual de la galería */
+.gallery-item {
+    flex: 0 1 calc(33.333% - 20px); /* 3 columnas en pantallas grandes */
+    min-width: 250px; /* Evita que se encojan demasiado en pantallas pequeñas */
+    text-align: center;
+    
+}
+
+/* Contenedor interno de la imagen para controlar el desbordamiento durante el zoom */
+.image-box {
+    width: 100%;
+    overflow: hidden;
+    background-color: #000;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Sombra suave inferior como el boceto */
+    border-radius: 2px;
+    
+}
+
+/* Estado inicial de las imágenes */
+.image-box img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover; /* Recorta la imagen para que todas tengan la misma altura */
+    display: block;
+    
+    /* Efecto inicial: Escala de grises (opcional para dar contraste al pasar el mouse) */
+    filter: grayscale(30%); 
+    transition: filter 0.4s ease, transform 0.4s ease; /* Transición suave */
+}
+
+/* REQUERIMIENTO: Pseudoclase hover con cambio de filtro y transformaciones */
+.gallery-item:hover .image-box img {
+    filter: grayscale(0%) contrast(110%); /* Quita la escala de grises y mejora el brillo */
+    transform: scale(1.06); /* Efecto de acercamiento/zoom sutil */
+}
+
+.gallery-item:hover {
+    cursor: pointer;
+}
+
+/* Estilo para los textos debajo de las imágenes (Imagen 1, Imagen 2, etc.) */
+.image-caption {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 12px;
+}
+
+/* ==========================================
+   ESTILOS ADICIONALES PARA VIDEOS.HTML
+   ========================================== */
+
+/* Contenedor principal de la sección de videos */
+.videos-container {
+    max-width: 700px; /* Un ancho ligeramente más cerrado para que los videos luzcan estéticos */
+    margin: 160px auto 40px auto; /* Respeta la cabecera fija superior */
+    padding: 0 20px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+}
+.videos-container h1, 
+.videos-container h2, 
+.videos-container h3 {
+    color: #ffffff !important;
+}
+
+/* 2. Asegura que todos los párrafos de texto (Lorem Ipsum o descripciones) sean blancos */
+.videos-container p {
+    color: #ffffff !important;
+}
+
+/* 3. Si tienes enlaces o texto con etiquetas especiales adentro */
+.videos-container span,
+.videos-container div {
+    color: #ffffff;
+}
+
+/* Título centralizado */
+.section-title {
+    font-family: 'Georgia', serif;
+    font-size: 1.6rem;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+/* Texto introductorio */
+.intro-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+/* Bloque contenedor por cada video */
+.video-item {
+    margin-bottom: 45px;
+}
+
+/* Truco CSS para hacer IFRAMES responsivos (Manteniendo proporción 16:9) */
+.video-responsive {
+    position: relative;
+    padding-bottom: 56.25%; /* Relación de aspecto 16:9 (9 dividido por 16 = 0.5625) */
+    height: 0;
+    overflow: hidden;
+    margin-bottom: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* Sombra idéntica a la del boceto */
+}
+
+.video-responsive iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Descripciones debajo de los videos */
+.video-description {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #666;
+    text-align: justify; /* Justificado como se aprecia en el diseño original */
+    margin-top: 15px;
+}
+/* ==========================================
+   ESTILOS PARA CONTACTOS.HTML
+   ========================================== */
+
+.contenedor-contacto{
+    width: 85%;
+    margin: 160px auto 30px auto; /* Baja el contenido para que no quede debajo del menú */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+    color: white;
+}
+
+.info-contacto,
+.formulario-contacto{
+    flex: 1;
+    min-width: 350px;
+}
+
+/* Títulos */
+.info-contacto h2,
+.formulario-contacto h2{
+    text-align: center;
+    margin-bottom: 15px;
+    color: orange;
+    font-family: Georgia, serif;
+}
+
+/* Tabla de información */
+.info-contacto table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.info-contacto table td{
+    border: 1px solid #ffffff;
+    padding: 12px;
+    vertical-align: top;
+}
+
+/* Horario */
+.horario{
+    border: 1px solid #ffffff;
+    padding: 12px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* Imagen */
+.imagen-contacto{
+    display: block;
+    width: 220px;
+    height: auto;
+    margin: 20px auto;
+}
+
+/* Contenedor del formulario */
+.formulario-contacto{
+    color: white;
+}
+
+.formulario-contacto form{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Etiquetas */
+.formulario-contacto label{
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+/* Campos */
+.formulario-contacto input,
+.formulario-contacto textarea{
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Área de texto */
+.formulario-contacto textarea{
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Botón */
+.formulario-contacto button{
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #666;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.formulario-contacto button:hover{
+    background-color: orange;
+    color: black;
+}
+
+/* Mapa */
+.mapa{
+    width: 85%;
+    margin: 30px auto;
+}
+
+.mapa iframe{
+    width: 100%;
+    height: 450px;
+    border: 2px solid #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 768px){
+
+    .contenedor-contacto{
+        flex-direction: column;
+    }
+
+    .info-contacto,
+    .formulario-contacto{
+        width: 100%;
+    }
+
+    .imagen-contacto{
+        width: 180px;
+    }
+
+    .mapa{
+        width: 95%;
+    }
+
+}
+/*=========================================
+            NOSOTROS
+==========================================*/
+
+.nosotros-container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 160px auto 40px;
+    color: white;
+}
+
+.titulo-nosotros{
+    background: #0f2348;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo-nosotros h2{
+    color: white;
+    font-family: Georgia, serif;
+}
+
+/* MODIFICADO: Añadimos 'align-items: stretch' para que la imagen de la derecha herede la altura total */
+.contenido-nosotros{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: stretch; 
+}
+
+/* NUEVO: Contenedor flex para agrupar el texto y las dos fotos del lado izquierdo */
+.bloque-izquierdo-nosotros {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.texto-nosotros h3{
+    color: orange;
+    margin-bottom: 15px;
+    border-bottom: 2px solid orange;
+    padding-bottom: 8px;
+}
+
+/* MODIFICADO: Bajamos un poco el margin-bottom para controlar mejor el espacio con las fotos de abajo */
+.texto-nosotros p{
+    text-align: justify;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #dddddd;
+}
+
+/* MODIFICADO: Quitamos el 'height: 500px' fijo para que la imagen vertical crezca de forma dinámica */
+.imagen-lateral img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 2px solid orange;
+}
+
+/* MODIFICADO: Cambiamos a 'grid' con dos columnas para que las dos fotos midan exactamente lo mismo dentro del bloque */
+.galeria-nosotros{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: auto; /* Empuja la galería al fondo del bloque izquierdo */
+}
+
+/* MODIFICADO: Quitamos el 'width: 375px' fijo para que las fotos se adapten de forma responsive al 100% de sus nuevas columnas */
+.galeria-nosotros img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 2px solid orange;
+}
+
+.footer-nosotros{
+    background: #0f2348;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-nosotros p{
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Redes sociales */
+
+.contacto-redes{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.contacto-redes a{
+    width: 40px;
+    height: 40px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.contacto-redes a:hover{
+    background: orange;
+    color: black;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .contenido-nosotros{
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-lateral img{
+        height: 300px;
+    }
+
+    .galeria-nosotros img{
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
+/*=========================================
+        PROMOCIONES.HTML
+==========================================*/
+
+.promociones-container{
+    width: 90%;
+    max-width: 1000px;
+    margin: 160px auto 50px;
+    color: white;
+    text-align: center;
+}
+
+.promociones-container h2{
+    font-family: Georgia, serif;
+    color: orange;
+    margin-bottom: 15px;
+}
+
+.promociones-container .descripcion{
+    color: #d9d9d9;
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+/* Tarjeta principal */
+
+.tarjeta-promocion{
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    border: 2px dashed orange;
+    border-radius: 12px;
+    background: #111;
+    box-shadow: 0 0 18px rgba(255,140,0,.35);
+
+    animation: flotar 2.5s ease-in-out infinite;
+}
+
+.tarjeta-promocion h3{
+    color: #ffc107;
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-family: Georgia, serif;
+}
+
+.tarjeta-promocion p{
+    color: #f1f1f1;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Botón */
+
+.btn-cupon{
+    background: orange;
+    color: black;
+    border: none;
+    padding: 14px 35px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .35s;
+}
+
+.btn-cupon:hover{
+    background: #ffc107;
+    transform: scale(1.08);
+}
+
+/* Animación requerida (Keyframes) */
+
+@keyframes flotar{
+
+    0%{
+        transform: translateY(0);
+        box-shadow: 0 0 18px rgba(255,140,0,.35);
+    }
+
+    50%{
+        transform: translateY(-10px);
+        box-shadow: 0 0 30px rgba(255,140,0,.70);
+    }
+
+    100%{
+        transform: translateY(0);
+        box-shadow: 0 0 18px rgba(255,140,0,.35);
+    }
+
+}
+
+/* Imagen de promoción */
+
+.promocion-img{
+    width: 220px;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 10px;
+}
+
+/* Texto del cupón */
+
+.codigo-cupon{
+    color: #ffc107;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Redes sociales */
+
+.promociones-redes{
+    margin-top: 45px;
+}
+
+.promociones-redes .social-icons{
+    justify-content: center;
+}
+
+/*=========================================
+        MEDIA QUERY
+==========================================*/
+
+@media(max-width:768px){
+
+    .promociones-container{
+        width:95%;
+        margin-top:140px;
+    }
+
+    .tarjeta-promocion{
+        padding:25px;
+    }
+
+    .tarjeta-promocion h3{
+        font-size:24px;
+    }
+
+    .tarjeta-promocion p{
+        font-size:15px;
+    }
+
+    .promocion-img{
+        width:170px;
+    }
+
+    .btn-cupon{
+        width:100%;
+        padding:14px;
+    }
+
+}
+/*=========================================
+            COMBOS.HTML
+=========================================*/
+
+.combos-container{
+    margin: 220px auto 50px;
+    max-width:1100px;
+}
+
+/* Título */
+
+.titulo-combos{
+    color:orange;
+    text-align:center;
+    font-family:Georgia, serif;
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.subtitulo-combos{
+    color:#dddddd;
+    text-align:center;
+    font-size:17px;
+    margin-bottom:45px;
+}
+
+/* Tarjetas */
+
+.combo-box{
+
+    background:#111111;
+
+    border:2px solid orange;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    transition:.4s;
+
+    height:100%;
+
+    box-shadow:0 0 12px rgba(255,165,0,.25);
+
+}
+
+.combo-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 22px orange;
+
+}
+
+/* Imagen */
+
+.combo-box img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+}
+
+/* Nombre */
+
+.combo-box h3{
+
+    color:orange;
+
+    font-family:Georgia, serif;
+
+    margin-top:18px;
+
+}
+
+/* Descripción */
+
+.combo-box p{
+
+    color:#ffffff;
+
+    line-height:1.7;
+
+    padding:10px 20px;
+
+}
+
+/* Precio */
+
+.combo-box h4{
+
+    color:#ffc107;
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+}
+
+/* Combo principal */
+
+.combo-destacado{
+
+    margin-top:25px;
+
+    background:#111111;
+
+    border:2px solid orange;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 0 20px rgba(255,165,0,.30);
+
+}
+
+.combo-destacado img{
+
+    width:100%;
+
+    height:420px;
+
+    object-fit:cover;
+
+}
+
+.combo-destacado h2{
+
+    color:orange;
+
+    font-family:Georgia, serif;
+
+    margin:25px 0 15px;
+
+}
+
+.combo-destacado p{
+
+    color:white;
+
+    font-size:18px;
+
+    line-height:2;
+
+}
+
+.combo-destacado h3{
+
+    color:#ffc107;
+
+    font-size:35px;
+
+    margin:20px 0 30px;
+
+}
+
+/* Footer */
+
+.blog-footer{
+
+    margin-top:50px;
+
+    border-top:1px solid #444;
+
+    padding-top:25px;
+
+}
+
+.social-text{
+
+    color:white;
+
+    margin-bottom:18px;
+
+}
+
+.blog-social-icons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+}
+
+.blog-social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    background:#222;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.blog-social-icons a:hover{
+
+    background:orange;
+
+    color:black;
+
+    transform:scale(1.1);
+
+}
+
+/*==============================
+      Responsive
+==============================*/
+
+@media(max-width:992px){
+
+    .combo-box img{
+
+        height:240px;
+
+    }
+
+    .combo-destacado img{
+
+        height:330px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .combos-container{
+
+        margin-top:150px;
+
+        width:95%;
+
+    }
+
+    .titulo-combos{
+
+        font-size:30px;
+
+    }
+
+    .subtitulo-combos{
+
+        font-size:15px;
+
+    }
+
+    .combo-box img{
+
+        height:220px;
+
+    }
+
+    .combo-destacado img{
+
+        height:240px;
+
+    }
+
+    .combo-destacado p{
+
+        font-size:16px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .titulo-combos{
+
+        font-size:26px;
+
+    }
+
+    .combo-box{
+
+        margin-bottom:20px;
+
+    }
+
+}

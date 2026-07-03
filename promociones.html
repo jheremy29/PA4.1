@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nando's Burger - Promociones</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="icon" type="image/png" href="img/logofavicon.png">
+
+</head>
+
+<body>
+    <header class="fixed-header">
+
+    <div class="header-container">
+
+        <h1 class="blog-logo">Nando´s Burger</h1>
+
+        <nav class="blog-nav">
+            <ul>
+
+                <li>
+                    <a href="index.html">
+                        <i class="fa-regular fa-heart"></i> INICIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="blog.html">
+                        <i class="fa-solid fa-pen"></i> BLOG
+                    </a>
+                </li>
+
+                <li>
+                    <a href="galeria.html">
+                        <i class="fa-regular fa-image"></i> CARTA
+                    </a>
+                </li>
+
+                <li>
+                    <a href="videos.html">
+                        <i class="fa-solid fa-video"></i> VIDEOS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="nosotros.html">
+                        <i class="fa-solid fa-users"></i> NOSOTROS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="promociones.html" class="active">
+                        <i class="fa-solid fa-tags"></i> PROMOCIONES
+                    </a>
+                </li>
+
+                <li>
+                    <a href="combos.html">
+                        <i class="fa-solid fa-burger"></i> COMBOS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contactos.html">
+                        <i class="fa-solid fa-envelope"></i> CONTACTOS
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- PROMOCIONES -->
+
+<section class="promociones-container">
+
+    <h2>🔥 PROMOCIONES EXCLUSIVAS 🔥</h2>
+
+    <p class="descripcion">
+        Aprovecha nuestras mejores promociones por tiempo limitado y disfruta del auténtico sabor de Nando's Burger.
+    </p>
+
+    <div class="tarjeta-promocion">
+
+        <img src="img/promoburger.avif" class="promocion-img" alt="Promoción">
+
+        <h3>2x1 EN HAMBURGUESAS</h3>
+
+        <p>
+            Compra una hamburguesa clásica y llévate otra totalmente GRATIS.
+            Promoción válida todos los martes y jueves.
+        </p>
+
+        <button class="btn-cupon" onclick="cupon()">
+            Reclamar Cupón
+        </button>
+
+    </div>
+
+    <div class="promociones-redes">
+
+        <h3>Síguenos</h3>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script>
+
+function cupon(){
+
+Swal.fire({
+
+icon:'success',
+
+title:'¡Cupón Activado!',
+
+html:`
+<b>Código:</b><br><br>
+
+<h2 style="color:orange;">NANDO2026</h2>
+
+<p>Presenta este código en tu próxima compra.</p>
+`,
+
+confirmButtonColor:'#ff9800',
+
+confirmButtonText:'Aceptar'
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
